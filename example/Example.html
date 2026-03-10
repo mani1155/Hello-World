@@ -6,6 +6,19 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Hello World</h1>
+    <label for="name">Enter your name:</label>
+    <input type="text" id="name">
+    <!-- Add a button to trigger the log action -->
+    <button onclick="logName()">Log Name</button>
+
+    <script>
+        // Define a function that gets the value and logs it
+        function logName() {
+            // This code runs only when the button is clicked
+            var nameInput = document.getElementById("name");
+            var a = nameInput.value; 
+            alert("Hello "+a);
+        }
+    </script>
 </body>
 </html>
